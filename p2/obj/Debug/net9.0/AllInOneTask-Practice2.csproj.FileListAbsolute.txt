@@ -1,0 +1,14 @@
+C:\Users\Tuf\Desktop\homme\p2\bin\Debug\net9.0\AllInOneTask-Practice2.exe
+C:\Users\Tuf\Desktop\homme\p2\bin\Debug\net9.0\AllInOneTask-Practice2.deps.json
+C:\Users\Tuf\Desktop\homme\p2\bin\Debug\net9.0\AllInOneTask-Practice2.runtimeconfig.json
+C:\Users\Tuf\Desktop\homme\p2\bin\Debug\net9.0\AllInOneTask-Practice2.dll
+C:\Users\Tuf\Desktop\homme\p2\bin\Debug\net9.0\AllInOneTask-Practice2.pdb
+C:\Users\Tuf\Desktop\homme\p2\obj\Debug\net9.0\AllInOneTask-Practice2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tuf\Desktop\homme\p2\obj\Debug\net9.0\AllInOneTask-Practice2.AssemblyInfoInputs.cache
+C:\Users\Tuf\Desktop\homme\p2\obj\Debug\net9.0\AllInOneTask-Practice2.AssemblyInfo.cs
+C:\Users\Tuf\Desktop\homme\p2\obj\Debug\net9.0\AllInOneTask-Practice2.csproj.CoreCompileInputs.cache
+C:\Users\Tuf\Desktop\homme\p2\obj\Debug\net9.0\AllInOneTask-Practice2.dll
+C:\Users\Tuf\Desktop\homme\p2\obj\Debug\net9.0\refint\AllInOneTask-Practice2.dll
+C:\Users\Tuf\Desktop\homme\p2\obj\Debug\net9.0\AllInOneTask-Practice2.pdb
+C:\Users\Tuf\Desktop\homme\p2\obj\Debug\net9.0\AllInOneTask-Practice2.genruntimeconfig.cache
+C:\Users\Tuf\Desktop\homme\p2\obj\Debug\net9.0\ref\AllInOneTask-Practice2.dll
